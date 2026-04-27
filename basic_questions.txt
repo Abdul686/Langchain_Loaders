@@ -1,0 +1,131 @@
+Okay, here are 15 basic MCQs (Multiple Choice Questions) on Python and Linux, suitable for a job interview, ranging in difficulty. I've aimed for questions that assess fundamental understanding rather than deep technical expertise.
+
+**Python Basics**
+
+1. **Which of the following is the correct way to print "Hello, World!" in Python?**
+    a)  print("Hello, World!")
+    b)  print("Hello, World")
+    c)  print("Hello, World!")
+    d)  print("Hello, World!")
+
+2. **What is the purpose of the `len()` function in Python?**
+    a)  To calculate the square root of a number.
+    b)  To determine the length of a string.
+    c)  To convert a number to a string.
+    d)  To perform mathematical operations.
+
+3. **What does the `if` statement in Python do?**
+    a)  It executes a block of code only if a condition is true.
+    b)  It executes a block of code if a condition is false.
+    c)  It prints a message to the console.
+    d)  It creates a new variable.
+
+4. **Which of the following is a valid way to define a function in Python?**
+    a)  `def my_function():`
+    b)  `my_function()`
+    c)  `my_function:  `
+    d)  `my_function: def`
+
+5. **What is the output of the following code?**
+    ```python
+    x = 5
+    y = 2
+    print(x / y)
+    ```
+    a)  2.5
+    b)  2
+    c)  2.0
+    d)  Error
+
+**Linux Basics**
+
+6. **What is the primary purpose of the `ls` command in Linux?**
+    a)  To display the contents of a file.
+    b)  To list files and directories.
+    c)  To create new files.
+    d)  To edit files.
+
+7. **Which command is used to change the ownership of a file?**
+    a)  `mkdir`
+    b)  `rm`
+    c)  `chown`
+    d)  `cp`
+
+8. **What does the `cd` command do in Linux?**
+    a)  Creates a new directory.
+    b)  Changes the current directory.
+    c)  Copies files between directories.
+    d)  Deletes files.
+
+9. **What is the difference between `grep` and `find`?**
+    a)  `grep` searches for patterns in files, while `find` searches for files.
+    b)  `grep` searches for patterns in files, while `find` searches for files.
+    c)  `grep` searches for files, while `find` searches for patterns.
+    d)  `grep` and `find` are interchangeable.
+
+10. **What does the `man` command do?**
+    a)  To create a new file.
+    b)  To display the manual page for a command.
+    c)  To execute a command.
+    d)  To delete files.
+
+11. **Which of the following is a common use case for the `sudo` command?**
+    a)  To create a new user account.
+    b)  To execute a command with administrator privileges.
+    c)  To copy files to a different location.
+    d)  To modify system settings.
+
+12. **What does the `echo` command do?**
+    a)  To create a new file.
+    b)  To display text on the console.
+    c)  To delete a file.
+    d)  To execute a command.
+
+13. **What is the purpose of the `tail` command in Linux?**
+    a)  To create a new file.
+    b)  To display the last few lines of a file.
+    c)  To compress files.
+    d)  To rename files.
+
+14. **Which of the following is a valid way to execute a shell script in Linux?**
+    a)  `script.sh`
+    b)  `script.sh`
+    c)  `script.sh`
+    d)  `script.sh`
+
+15. **What does the `exit` command do?**
+    a)  Creates a new file.
+    b)  Exits the current shell process.
+    c)  Prints a message to the console.
+    d)  Deletes a file.
+
+---
+
+**Answer Key (Hidden - Reveal after the interview)**
+
+1.  a
+2.  b
+3.  a
+4.  a
+5.  b
+6.  b
+7.  c
+8.  b
+9.  a
+10. b
+11. b
+12. b
+13. b
+14. c
+15. b
+
+**Important Notes for Interviewers:**
+
+*   **Difficulty Levels:** These are basic.  You'll want to adjust the difficulty based on the specific role and the candidate's experience.
+*   **Context:**  Consider the context of the role.  A more advanced question might be appropriate for a DevOps engineer.
+*   **Follow-Up:**  Don't just ask the question and move on.  Ask follow-up questions to probe deeper understanding.  For example, "Why did you choose that method?" or "Can you give me an example of when you would use this command?"
+
+To help me tailor these questions even further, could you tell me:
+
+*   What type of job are you hiring for? (e.g., Python developer, Linux system administrator, DevOps engineer, etc.)
+*   What is the level of experience you're looking for? (e.g., entry-level, mid-level, senior)

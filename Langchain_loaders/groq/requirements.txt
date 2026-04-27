@@ -1,0 +1,36 @@
+# -------------------------
+# Python environment
+# -------------------------
+python-dotenv==1.0.1
+streamlit==1.31.1
+
+# -------------------------
+# LangChain ecosystem (STABLE 0.2.x)
+# -------------------------
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.16
+langchain-groq==0.1.6
+
+# -------------------------
+# Embeddings & Vector Store
+# -------------------------
+faiss-cpu==1.7.4
+ollama==0.1.8
+
+# -------------------------
+# Text splitting
+# -------------------------
+langchain-text-splitters==0.2.4
+
+# -------------------------
+# Web loading & parsing
+# -------------------------
+beautifulsoup4==4.12.3
+requests==2.31.0
+lxml==4.9.4
+
+# -------------------------
+# Utilities
+# -------------------------
+tqdm==4.66.1

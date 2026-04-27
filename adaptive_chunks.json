@@ -1,0 +1,492 @@
+[
+  {
+    "content": "",
+    "metadata": {
+      "type": "image",
+      "page": null
+    }
+  },
+  {
+    "content": "MaaS360 Technical Support Guide",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Table of Contents",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "IBM",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "1",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Welcome",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "As an IBM MaaS360 customer, you have access to a wide range of resources designed to help you if you experience issues with our products and services. We strive to provide you with excellent support, and we want you to know what to expect when you contact us. You deserve excellent service from the initial contact to the issue's resolution. We measure our success by your satisfaction.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Purpose of this document",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "The purpose of this document is to provide guidelines and reference materials that you may need if you require IBM MaaS360 service and support. We've produced this guide with the following objectives in mind:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Please review this guide carefully as it contains important information regarding the service and support of your MaaS360 products. Thank you for choosing MaaS360!",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "2",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Roles and responsibilities",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "The chart below describes the roles and responsibilities when interacting with MaaS360.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "3",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Getting started with MaaS360 Technical Support",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Overview",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "MaaS360 provides 24 x 7 x 365 coverage on all products for all customers. We have several Support Centers located around the world. Each center is staffed exclusively with MaaS360 employees and is responsible for covering the local business day. Native Japanese support will be provided during Japan Business hours, Monday through Friday.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "IBM MaaS360 support is structured in a 'NOC to NOC' model. End users experiencing issues must first call into their corporate Help Desk. If the corporate Help Desk is unable to resolve an issue it can be escalated to MaaS360 Technical Support. At this point MaaS360 Technical Support will work with the Help Desk and the user(s) to resolve all issues.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "When you contact MaaS360 Technical Support for assistance, we will document the issue in a case for your organization. We will track each unique issue in a separate case, which has its own case number and title. We will log every contact (chat, phone calls) about the issue into that case. We will close your case when you confirm your issue is resolved, or if you cannot address the issue further. Case closure means no further action is required from MaaS360",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Three contacts",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "If we have asked you for information to help us troubleshoot an issue but have not heard from you, we will attempt to contact you on three non-consecutive business days before we close the case. If we receive an out-of- office communication, we will document the timeframe in the case and will attempt to contact you again upon your return to the office. On the third contact, we will set a date/time for case closure at least 24 hours after that contact.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Pending client action",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "If you inform us that you cannot currently address an issue further, we will assign the case a status of Customer Update Required and wait for your next contact. After 48 hours, we will send you a notification asking for an update to the issue. You will receive another notification after 4 days if we did not get a response to the notification sent after 48 hours. Finally, there will be a final notification sent after 6 days of no response from you and the ticket will be considered resolved after 7 days of no response after we have asked for more information.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Reporting a problem",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Before calling Customer Support",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "In order for our Technical Support team to understand and quickly resolve your software support request, it is important that you take the following steps before contacting us. You will need to gather information about the problem and have it on hand when discussing the situation with the technical support specialist.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Define the problem",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "To expedite the problem solving process, be sure that you can articulate the problem and the symptoms before contacting MaaS360 Technical Support. It is very important that you are as specific as possible in explaining a problem or a question to our technical support specialists. Our specialists want to be sure that they provide you with the precise solution for the problem scenario. Therefore, the better they understand your specific scenario, the better they will be able to resolve it.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "4",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Gather background information",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "To effectively and efficiently solve a problem, our technical support specialist needs to have all of the relevant information about the problem. Being able to answer the following questions will help us in our efforts to resolve your problem:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Contacting MaaS360 Technical Support",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "As noted above, MaaS360 provides support for all products and services through its 24x7 Technical Support Center.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "When calling or submitting a problem to MaaS360 Technical Support about a particular service request, please have the following information ready:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "You can manage your support experience through the MaaS360 Product Support Page on the IBM Support Community. Here you can update a case, open a new case, chat with support and search old cases.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Telephone",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "To contact MaaS360 Technical Support over the phone please use these numbers:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "If all technicians are busy when a call arrives, the caller will be placed in queue for the next available technician.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "5",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Case severity levels",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Although we strive to assist you with all issues in a timely manner, we use severity levels to separate mission critical issues from questions, allowing us to respond appropriately to each issue. The chart below defines the severity levels used within MaaS360 Technical Support.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "6",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Case response times",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "When you create a case with MaaS360 Technical Support, you can expect a return contact and status updates within the targeted response times listed below based on the severity levels defined above:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "Case status",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "A case can have one of the following statuses:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "7",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Escalation management",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "An escalation elevates the urgency level of a situation to minimize business impact. A case may be escalated to receive more resources and management attention. An escalation may be requested by the customer, or initiated by MaaS360. If you would like to escalate an issue or are dissatisfied with the handling of your case, contact your Account Manager. Your Account Manager will request the escalation and notify the Support Manager.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Internal escalation schedule",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "If issues are not resolved in a timely manner, internal escalations and notifications will occur according to the schedule below:",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "8",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "",
+    "metadata": {
+      "type": "table",
+      "page": null
+    }
+  },
+  {
+    "content": "9",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Appendix A: Technical Support contact information",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Native Japanese support will be provided during Japan's business hours, Monday through Friday.",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "2. On-Site Level 3 Technician",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Call the 800 number above and request a Level 3 Technician",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "aclarke@us.ibm.com",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Program Director, MaaS360 Support - Chris",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Rhein",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "crhein@us.ibm.com",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "Program Director, Customer Platform Services Norton Brainard",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  },
+  {
+    "content": "10",
+    "metadata": {
+      "type": "text",
+      "page": null
+    }
+  }
+]

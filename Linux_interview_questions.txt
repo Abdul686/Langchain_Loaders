@@ -1,0 +1,129 @@
+Okay, here are 15 Multiple Choice Questions (MCQs) for a Junior Developer role, focusing on Linux command-line skills and understanding of directory structures, formatted as requested. I’ve aimed for a mix of difficulty levels.
+
+**Instructions:** Choose the *best* answer for each question.
+
+---
+
+**1.  Which command is used to list all files and directories in a given directory?**
+    A.  `ls`
+    B.  `dir`
+    C.  `find`
+    D.  `cd`
+
+**2.  What does the `grep` command do?**
+    A.  Compress files into a single archive.
+    B.  Search for lines containing a specific pattern within files.
+    C.  Create a new directory.
+    D.  Display the contents of a file.
+
+**3.  You want to make a new directory named "my_project" in your current location. Which command would you use?**
+    A.  `mkdir my_project`
+    B.  `cd my_project`
+    C.  `mkdir -p my_project`
+    D.  `touch my_project`
+
+**4.  What does the `chmod` command do?**
+    A.  Display the file's permissions.
+    B.  Change the permissions of a file or directory.
+    C.  Create a new file.
+    D.  Delete a file.
+
+**5.  Which of the following is a common directory structure for a software project?**
+    A.  `/home/user/documents`
+    B.  `/var/log`
+    C.  `/src/main.py`
+    D.  `/data/backup`
+
+**6.  You need to find all files that contain the string "error" in their name. Which command would be most useful?**
+    A.  `ls`
+    B.  `find`
+    C.  `cd`
+    D.  `echo`
+
+**7.  What does the `cd` command do?**
+    A.  Creates a new directory.
+    B.  Changes the current directory.
+    C.  Displays the contents of a file.
+    D.  Deletes a file.
+
+**8.  Which of the following is a typical use case for the `find` command?**
+    A.  To create a new file.
+    B.  To display the contents of a file.
+    C.  To locate files based on their name, size, or other attributes.
+    D.  To rename a file.
+
+**9.  You want to check if a file exists on your system. Which command would be most appropriate?**
+    A.  `ls`
+    B.  `pwd`
+    C.  `stat`
+    D.  `echo`
+
+**10. What does the `cd` command do?**
+    A.  Creates a new directory.
+    B.  Changes the current directory.
+    C.  Displays the contents of a file.
+    D.  Deletes a file.
+
+**11.  You need to create a symbolic link (symlink) to a file. Which command would you use?**
+    A.  `rm`
+    B.  `cp`
+    C.  `ln -s`
+    D.  `mv`
+
+**12.  What does the `touch` command do?**
+    A.  Delete a file.
+    B.  Create an empty file.
+    C.  Rename a file.
+    D.  Display the contents of a file.
+
+**13.  Which of the following is a common use case for the `grep` command?**
+    A.  To display the contents of a file.
+    B.  To search for lines containing a specific pattern within files.
+    C.  To create a new directory.
+    D.  To delete a file.
+
+**14.  You want to recursively search for all `.txt` files within a directory and its subdirectories. Which command would be most suitable?**
+    A.  `ls`
+    B.  `cd`
+    C.  `find`
+    D.  `echo`
+
+**15.  What is the purpose of the `mkdir` command?**
+    A.  To delete a file.
+    B.  To create a directory.
+    C.  To rename a file.
+    D.  To copy a file.
+
+---
+
+**Answer Key:**
+
+1.  A
+2.  B
+3.  A
+4.  B
+5.  C
+6.  B
+7.  B
+8.  C
+9.  C
+10. B
+11. C
+12. B
+13. B
+14. C
+15. B
+
+---
+
+**Scoring:**
+
+*   **13-15 Correct:** Excellent! You have a strong understanding of Linux command-line basics.
+*   **9-12 Correct:** Good. You have a solid foundation, but further practice is recommended.
+*   **5-8 Correct:**  Needs Improvement.  Focus on reviewing the fundamentals of Linux command-line usage.
+*   **0-4 Correct:**  Further Study Required.  Start with a basic Linux tutorial and practice with these commands.
+
+To help me tailor these questions further, could you tell me:
+
+*   What is the specific level of experience you're looking for (e.g., entry-level, intermediate)?
+*   Are there any specific technologies or tools the Junior Developer will be working with (e.g., Python, databases)?

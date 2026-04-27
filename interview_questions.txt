@@ -1,0 +1,139 @@
+Okay, here are 15 Multiple Choice Questions (MCQs) designed for a Junior Python Developer role, covering Linux, Python basics, and common development concepts. I’ve aimed for a mix of difficulty levels and focus on practical application.
+
+**Instructions:** Choose the *best* answer for each question.
+
+---
+
+**1.  Which command is used to list the contents of a directory?**
+    A.  `ls`
+    B.  `dir`
+    C.  `pwd`
+    D.  `cd`
+
+    Correct Answer: A. `ls`
+
+**2.  What does the `grep` command do?**
+    A.  Prints a list of files.
+    B.  Searches for lines containing a specific pattern within files.
+    C.  Creates a new file.
+    D.  Displays the contents of a file.
+
+    Correct Answer: B. Searches for lines containing a specific pattern within files.
+
+**3.  What does the `chmod` command do?**
+    A.  Creates a new file.
+    B.  Changes the permissions of a file or directory.
+    C.  Displays the file's size.
+    D.  Copies a file to another location.
+
+    Correct Answer: B. Changes the permissions of a file or directory.
+
+**4.  Which of the following is a list in Python?**
+    A.  A single variable.
+    B.  A collection of items, typically ordered.
+    C.  A comment in the code.
+    D.  A function definition.
+
+    Correct Answer: B. A collection of items, typically ordered.
+
+**5.  What is a tuple in Python?**
+    A.  A type of loop.
+    B.  An immutable (unchangeable) sequence of items.
+    C.  A function that returns a value.
+    D.  A way to create a dictionary.
+
+    Correct Answer: B. An immutable (unchangeable) sequence of items.
+
+**6.  Which of the following is a Python loop?**
+    A.  `for` loop
+    B.  `while` loop
+    C.  `if` statement
+    D.  `try` block
+
+    Correct Answer: A. `for` loop
+
+**7.  What does the `print()` function do?**
+    A.  Stores data in a variable.
+    B.  Displays output to the console.
+    C.  Creates a new file.
+    D.  Executes a program.
+
+    Correct Answer: B. Displays output to the console.
+
+**8.  What is the purpose of a `try...except` block in Python?**
+    A.  To define a function.
+    B.  To handle potential errors during program execution.
+    C.  To create a new variable.
+    D.  To comment out the code.
+
+    Correct Answer: B. To handle potential errors during program execution.
+
+**9.  What does the `if` statement in Python check?**
+    A.  The value of a variable.
+    B.  The current time.
+    C.  The condition (a Boolean expression).
+    D.  The length of a string.
+
+    Correct Answer: C. The condition (a Boolean expression).
+
+**10.  What is the output of the following code?**
+    ```python
+    x = 5
+    y = 2
+    print(x + y)
+    ```
+    A. 7
+    B. 7
+    C. 10
+    D. 10
+
+    Correct Answer: B. 7
+
+**11.  What is the purpose of a list comprehension in Python?**
+    A.  To define a function.
+    B.  A concise way to create lists based on existing iterables.
+    C.  To create a dictionary.
+    D.  To print a string.
+
+    Correct Answer: B. A concise way to create lists based on existing iterables.
+
+**12.  Which of the following is an example of a data structure that is mutable?**
+    A.  A list
+    B.  A tuple
+    C.  A dictionary
+    D.  A set
+
+    Correct Answer: A. A list
+
+**13.  What does the `range()` function do?**
+    A.  Calculates the square root of a number.
+    B.  Generates a sequence of numbers.
+    C.  Prints a string.
+    D.  Creates a new file.
+
+    Correct Answer: B. Generates a sequence of numbers.
+
+**14.  What is the purpose of the `__init__` method in a Python class?**
+    A.  To define the class's name.
+    B.  To initialize the object's attributes.
+    C.  To print the class's documentation.
+    D.  To create a new function.
+
+    Correct Answer: B. To initialize the object's attributes.
+
+**15.  Which of the following is a common use case for using a dictionary?**
+    A.  Storing and retrieving data based on keys.
+    B.  Creating a complex mathematical formula.
+    C.  Displaying a user's profile.
+    D.  Creating a file.
+
+    Correct Answer: A. Storing and retrieving data based on keys.
+
+
+---
+
+**To help me tailor the questions further, could you tell me:**
+
+*   **What specific Python libraries or frameworks will the junior developer be working with?** (e.g., Django, Flask, Pandas, NumPy)
+*   **What is the overall focus of the role?** (e.g., backend development, data analysis, web development)
+*   **Are there any specific areas you'd like to emphasize?** (e.g., object-oriented programming, error handling)
